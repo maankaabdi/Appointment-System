@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header section -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="" class="logo">
+                    <img src="Images/logo.jpeg" alt="">
+                    <span>Maali Hospital</span>
+                     </a>
+                    <!-- <button id="navBtn"><img src="Images/menu.png" alt=""></button> -->
+                    <ul>
+                        <div class="coverlay"></div>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about-section">About</a></li>
+                        <li><a href="#doctors-section">Docrores</a></li>
+                        <li> <a href="#appointmen-section">Appointment</a></li>
+                        <!-- <button id="closeNav"><img src="Images/close.png" alt=""></button> -->
+                        
+                    </ul>
+
+                
+            </nav>
+        </div>
+    </header>
+    <!-- hero section -->
+     <div class="container">
+        <div class="hero">
+            <div>
+                <!-- <span>waxa ku qorata header</span> -->
+                <h1>Doctor Appointment System</h1>
+                <p> Web application-kan wuxuu kaa caawinaa inaad si fudud u qabsato ballan dhakhtar,adigoo gurigaga joogo.</p>
+                 <div>
+                    <button><a href="#appointmen-section">Appointment</a></button>
+                    <!-- <button>Contact us</button> -->
+                </div> 
+            </div>
+            <div><img src="Images/homepade.png" alt=""></div>
+        </div>
+     </div>
+     </div>
+
+
+     <!-- about section -->
+      <section id="about-section">
+        <div class="container">
+            <div class="about">
+                <img src="Images/background.jpg" alt="">
+                <div class="text title">
+                    <h2>About us</h2>
+                    <p>Doctor Appointment System waa web application casri ah oo loo sameeyay in uu fududeeyo
+habka bukaanadu ula xiriiraan dhakhaatiirta isla markaana ay si sahlan u qabsadaan ballamaha.
+Ujeedadeennu waa inaan yareyno waqtiga lumaya, kana dhigno adeegga caafimaadka mid
+fudud, degdeg ah, isla markaana la heli karo.
+                    </p>
+                
+                   <div class="icons">
+                   <a href="#"><img src="Images/facebook.png" alt="facebook"></a>
+                   <a href="#"><img src="Images/instagram.png" alt="instigram"></a>
+                   <a href="#"><img src="Images/twitter.png" alt="x"></a>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- doctores section -->
+       <section id="doctors-section">
+        <div class="container">
+            <div class="doctors title">
+                <h2>doctors</h2>
+                <div class="doctors">
+                    <div class="doctor-slide">
+                        <div class="slide">
+                            <img src="Images/man1.jpeg" alt="">
+                            <h4>Dr Maxamad Adam</h4>
+                            <p>Qalimada Guud</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/girl1.jpeg" alt="">
+                            <h4>Dr Ramlo Maxamad </h4>
+                            <p>Cunaha Iyo Sanka</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/man2.jpeg" alt="">
+                            <h4>Dr Ali Husen</h4>
+                            <p>Maqaarka</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/man3.jpeg" alt="">
+                            <h4>Dr Ahmad Maxamad </h4>
+                            <p>Kilyaha iyo Kadi mareenka</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/gril2.jpeg" alt="">
+                            <h4>Dr Sahra Abdi</h4>
+                            <p>Caruurta</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/man4.jpeg" alt="">
+                            <h4>Dr Adam Cumar</h4>
+                            <p>Qalimada Guud</p>
+                        </div>
+                        <div class="slide">
+                            <img src="Images/gril3.jpeg" alt="">
+                            <h4>Dr Hiba Adam</h4>
+                            <p>Qalimada wadnaha</p>
+                        </div>
+                        
+
+                    </div>
+
+                </div>
+                <div class="btns">
+                    <button id="btn-left"><img src="Images/left-arrow.png" alt="left side" ></button>
+                    <button id="btn-right"><img src="Images/right-arrow.png" alt="left side"  width="20px;  "></button>
+                </div>
+            </div>
+        </div>
+       </section>
+
+
+       <!-- appointment -->
+     <section id="appointmen-section">
+        <h2>Book Appointment</h2>
+
+     <form id="form">
+      <input id="name" placeholder="Full Name">
+      <input id="age" type="number" placeholder="Age">
+      <input id="phone" placeholder="Phone Number">
+
+    <select id="doctor">
+      <option value="">Select Doctor</option>
+    </select>
+
+    <input type="date" id="date">
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="message"></p>
+  <h3>User Information</h3>
+  
+
+  <ul id="list"></ul>
+  <button id="clearAll">Clear All Appointments</button>
+</section>  
+<!-- footer section -->
+ <footer>
+    <div class="container">
+        <div class="footer-info">
+            <p>@2026 maali hospital</p>
+            <div class="icons">              
+                   <a href="#"><img src="Images/facebook.png" alt="facebook"></a>
+                   <a href="#"><img src="Images/instagram.png" alt="instigram"></a>
+                   <a href="#"><img src="Images/twitter.png" alt="x"></a>              
+
+            </div>
+            
+        </div>
+    </div>
+ </footer>
+
+       
+    <script src="app.js"></script>
+</body>
+</html>
